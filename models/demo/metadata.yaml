@@ -1,0 +1,17 @@
+# Definition of metadata for demo. Please do not add ccmm model here,
+# add the ccmm_preset instead.
+Metadata:
+  properties:
+    title:
+      type: fulltext+keyword
+    languages:
+      type: array
+      items:
+        type: vocabulary
+        vocabulary-type: languages
+    sample_colour:
+      type: fulltext
+      label:
+        en: Colour
+      help:
+        en: Select the dominant colour of the sample.

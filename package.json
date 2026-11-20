@@ -49,6 +49,7 @@
     "qs": "^6.9.1",
     "query-string": "^7.0.0",
     "react": "^16.13.0",
+    "react-colorful": "^5.8.1",
     "react-copy-to-clipboard": "^5.0.0",
     "react-datepicker": "^4.21.0",
     "react-dnd": "^11.1.0",

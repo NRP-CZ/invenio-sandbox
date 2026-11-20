@@ -1,4 +1,23 @@
-# Data Catch-all Repository
+# Simple REACT Colour Picker Component Demo
+
+This demo was created for the December 2026 [CESNET Invenio Community Meeting](https://nrp-cz.github.io/docs/administration/cesnet_invenio_community#meetings-details--presentations). For more details on customizing CESNET Invenio GUI see the [documentation](https://nrp-cz.github.io/docs/customize/model_ui).
+
+- shown on Data Catch-all Repository codebase (CESNET Invenio v14)
+- added "demo" model
+  - see models/demo/metadata.yaml
+- added react-colorful dependency in ui/demo/webpack.py​
+  - https://www.npmjs.com/package/react-colorful​
+- added colour picker react component to form in new section
+  - see: ui/demo/semantic-ui/js/demo/forms​
+- display the new demo details page
+  - see ui/demo/templates/semantic-ui/demo/record_detail/main.html​
+
+
+![Deposition form](demo-images/deposition-form.png)
+
+
+![Record details](demo-images/record-detail.png)
+
 
 ## Repository layout
 

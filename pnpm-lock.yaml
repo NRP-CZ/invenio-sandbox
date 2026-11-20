@@ -152,6 +152,9 @@ importers:
       react:
         specifier: ^16.13.0
         version: 16.14.0
+      react-colorful:
+        specifier: ^5.8.1
+        version: 5.8.1(react-dom@16.14.0(react@16.14.0))(react@16.14.0)
       react-copy-to-clipboard:
         specifier: ^5.0.0
         version: 5.1.1(react@16.14.0)
@@ -5237,6 +5240,12 @@ packages:
 
   react-base16-styling@0.6.0:
     resolution: {integrity: sha512-yvh/7CArceR/jNATXOKDlvTnPKPmGZz7zsenQ3jUwLzHkNUR0CvY3yGYJbWJ/nnxsL8Sgmt5cO3/SILVuPO6TQ==}
+
+  react-colorful@5.8.1:
+    resolution: {integrity: sha512-oz68bhsnFWnpDf1ZR8daiQbYpXUnM2h2J6hl9Zg2rTpM/DU6vCqe1E+CpqmqLnJucMZetHZeifSAfJ+geN9lcA==}
+    peerDependencies:
+      react: '>=16.8.0'
+      react-dom: '>=16.8.0'
 
   react-copy-to-clipboard@5.1.1:
     resolution: {integrity: sha512-s+HrzLyJBxrpGTYXF15dTgMjAJpEPZT/Yp6NytAtZMRngejxt6Pt5WrfFxLAcsqUDU6sY1Jz6tyHwIicE1U2Xg==}
@@ -11971,6 +11980,11 @@ snapshots:
       lodash.curry: 4.1.1
       lodash.flow: 3.5.0
       pure-color: 1.3.0
+
+  react-colorful@5.8.1(react-dom@16.14.0(react@16.14.0))(react@16.14.0):
+    dependencies:
+      react: 16.14.0
+      react-dom: 16.14.0(react@16.14.0)
 
   react-copy-to-clipboard@5.1.1(react@16.14.0):
     dependencies:
