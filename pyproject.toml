@@ -6,7 +6,7 @@ packages = []
 authors = []
 dependencies = [
    "oarepo[s3,rdm]>=14.2.1,<15.0.0",
-   "oarepo-app[ccmm-development,development,llm-development]>=7.0.0rc1,<8.0.0",
+   "oarepo-app[ccmm-development,development,llm-development]>=8.3.3,<9.0.0",
 ]
 requires-python = ">=3.14,<3.15"
 
